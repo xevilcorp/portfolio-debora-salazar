@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="40%" stop-color="#172a45"/>
+      <stop offset="70%" stop-color="#203a5e"/>
+      <stop offset="85%" stop-color="#465c7d"/>
+      <stop offset="95%" stop-color="#e28b58"/>
+      <stop offset="100%" stop-color="#f5af6e"/>
+    </linearGradient>
+
+    <linearGradient id="sunGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd599" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#f5af6e" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f5af6e" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#243b5a"/>
+      <stop offset="30%" stop-color="#14263f"/>
+      <stop offset="70%" stop-color="#0b172a"/>
+      <stop offset="100%" stop-color="#060c18"/>
+    </linearGradient>
+
+    <linearGradient id="terraceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="glassRailing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="520" fill="url(#skyGrad)"/>
+
+  <!-- Sun & Horizon Glow -->
+  <circle cx="560" cy="490" r="140" fill="url(#sunGlow)" filter="url(#softGlow)"/>
+  <ellipse cx="560" cy="510" rx="300" ry="25" fill="#fbd38d" opacity="0.4" filter="url(#glow)"/>
+
+  <!-- Distant Clouds / Atmospheric Layers -->
+  <path d="M0,380 Q300,350 600,370 T1200,360 L1200,520 L0,520 Z" fill="#203a5e" opacity="0.3"/>
+  <path d="M0,430 Q400,410 800,425 T1200,415 L1200,520 L0,520 Z" fill="#465c7d" opacity="0.35"/>
+  <path d="M0,470 Q250,455 650,465 T1200,460 L1200,520 L0,520 Z" fill="#8c6d6d" opacity="0.25"/>
+
+  <!-- Distant Port Silhouettes (Cranes / Terminals on Left) -->
+  <g opacity="0.4" fill="#1b2e4b">
+    <!-- Portainers / Cranes -->
+    <path d="M40,510 L60,440 L75,440 L70,510 Z"/>
+    <path d="M45,450 L110,410 L125,410 L70,450 Z"/>
+    <path d="M60,440 L130,440 L130,445 L60,445 Z"/>
+    
+    <path d="M120,510 L140,430 L155,430 L150,510 Z"/>
+    <path d="M125,440 L200,395 L215,395 L150,440 Z"/>
+    <path d="M140,430 L210,430 L210,435 L140,435 Z"/>
+
+    <path d="M200,510 L215,450 L228,450 L225,510 Z"/>
+    <path d="M205,460 L260,425 L270,425 L225,460 Z"/>
+
+    <!-- Terminal buildings / silos -->
+    <rect x="250" y="485" width="40" height="25" rx="2"/>
+    <rect x="295" y="475" width="55" height="35" rx="2"/>
+    <rect x="355" y="490" width="30" height="20" rx="2"/>
+  </g>
+
+  <!-- Distant Cargo Ship 1 (Far horizon, Center-Left) -->
+  <g opacity="0.6">
+    <!-- Hull -->
+    <path d="M380,508 L460,508 L450,514 L390,514 Z" fill="#182c44"/>
+    <!-- Bridge -->
+    <rect x="440" y="498" width="12" height="10" fill="#182c44"/>
+    <!-- Stacked Containers -->
+    <rect x="395" y="502" width="10" height="6" fill="#e05638"/>
+    <rect x="406" y="502" width="10" height="6" fill="#3b82f6"/>
+    <rect x="417" y="502" width="10" height="6" fill="#0d9488"/>
+    <rect x="428" y="502" width="10" height="6" fill="#eab308"/>
+    <rect x="400" y="497" width="10" height="5" fill="#3b82f6"/>
+    <rect x="412" y="497" width="10" height="5" fill="#e05638"/>
+    <rect x="424" y="497" width="10" height="5" fill="#0d9488"/>
+  </g>
+
+  <!-- Ocean / Sea Body -->
+  <rect y="510" width="1200" height="290" fill="url(#seaGrad)"/>
+
+  <!-- Water Reflections & Waves -->
+  <g opacity="0.6">
+    <ellipse cx="560" cy="520" rx="180" ry="3" fill="#ffd599" opacity="0.6"/>
+    <ellipse cx="550" cy="530" rx="140" ry="2.5" fill="#f5af6e" opacity="0.5"/>
+    <ellipse cx="570" cy="545" rx="200" ry="3" fill="#ffd599" opacity="0.4"/>
+    <ellipse cx="540" cy="565" rx="160" ry="2.5" fill="#f5af6e" opacity="0.35"/>
+    <ellipse cx="580" cy="590" rx="240" ry="3.5" fill="#38bdf8" opacity="0.25"/>
+    <ellipse cx="530" cy="625" rx="280" ry="4" fill="#38bdf8" opacity="0.2"/>
+    <ellipse cx="560" cy="670" rx="350" ry="5" fill="#38bdf8" opacity="0.15"/>
+  </g>
+
+  <!-- Mid-distance Giant Container Ship (Center & Heading Out to Global Sea) -->
+  <g id="main-cargo-ship" transform="translate(140, 40)">
+    <!-- Ship Reflection in Water -->
+    <ellipse cx="280" cy="525" rx="160" ry="6" fill="#0a1526" opacity="0.7"/>
+
+    <!-- Ship Hull -->
+    <path d="M120,495 L420,495 L445,475 L450,470 L400,470 L140,470 Z" fill="#0f1f38"/>
+    <path d="M120,495 L420,495 L405,510 L150,510 Z" fill="#091322"/>
+    <!-- Red waterline stripe -->
+    <path d="M135,492 L425,492 L420,496 L130,496 Z" fill="#dc2626" opacity="0.85"/>
+
+    <!-- Ship Bridge / Superstructure -->
+    <path d="M380,470 L415,470 L415,420 L385,420 Z" fill="#1e293b"/>
+    <rect x="388" y="425" width="22" height="5" fill="#38bdf8" opacity="0.8"/> <!-- Windows -->
+    <rect x="388" y="435" width="22" height="4" fill="#38bdf8" opacity="0.8"/>
+    <rect x="388" y="445" width="22" height="4" fill="#38bdf8" opacity="0.8"/>
+    <!-- Radar mast -->
+    <line x1="400" y1="420" x2="400" y2="395" stroke="#475569" stroke-width="3"/>
+    <line x1="392" y1="405" x2="408" y2="405" stroke="#475569" stroke-width="2"/>
+    <circle cx="400" cy="395" r="3" fill="#38bdf8"/>
+    <!-- Funnel / Exhaust -->
+    <rect x="368" y="435" width="10" height="25" fill="#334155"/>
+    <rect x="368" y="435" width="10" height="5" fill="#38bdf8"/>
+
+    <!-- Container Blocks (Rich colors, international freight) -->
+    <!-- Tier 1 -->
+    <rect x="155" y="452" width="32" height="18" fill="#0284c7" rx="1"/>
+    <rect x="190" y="452" width="32" height="18" fill="#ea580c" rx="1"/>
+    <rect x="225" y="452" width="32" height="18" fill="#16a34a" rx="1"/>
+    <rect x="260" y="452" width="32" height="18" fill="#ca8a04" rx="1"/>
+    <rect x="295" y="452" width="32" height="18" fill="#dc2626" rx="1"/>
+    <rect x="330" y="452" width="32" height="18" fill="#2563eb" rx="1"/>
+
+    <!-- Tier 2 -->
+    <rect x="160" y="434" width="32" height="17" fill="#dc2626" rx="1"/>
+    <rect x="195" y="434" width="32" height="17" fill="#0284c7" rx="1"/>
+    <rect x="230" y="434" width="32" height="17" fill="#ca8a04" rx="1"/>
+    <rect x="265" y="434" width="32" height="17" fill="#16a34a" rx="1"/>
+    <rect x="300" y="434" width="32" height="17" fill="#ea580c" rx="1"/>
+    <rect x="335" y="434" width="30" height="17" fill="#0284c7" rx="1"/>
+
+    <!-- Tier 3 -->
+    <rect x="195" y="416" width="32" height="17" fill="#16a34a" rx="1"/>
+    <rect x="230" y="416" width="32" height="17" fill="#dc2626" rx="1"/>
+    <rect x="265" y="416" width="32" height="17" fill="#0284c7" rx="1"/>
+    <rect x="300" y="416" width="32" height="17" fill="#ca8a04" rx="1"/>
+
+    <!-- Tier 4 Top -->
+    <rect x="235" y="399" width="30" height="16" fill="#ea580c" rx="1"/>
+    <rect x="268" y="399" width="30" height="16" fill="#2563eb" rx="1"/>
+
+    <!-- Container Corrugation lines -->
+    <line x1="165" y1="452" x2="165" y2="470" stroke="#000000" stroke-opacity="0.25"/>
+    <line x1="200" y1="452" x2="200" y2="470" stroke="#000000" stroke-opacity="0.25"/>
+    <line x1="235" y1="452" x2="235" y2="470" stroke="#000000" stroke-opacity="0.25"/>
+    <line x1="270" y1="452" x2="270" y2="470" stroke="#000000" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Global Route Lines in Sky (Constellations of trade connections) -->
+  <g opacity="0.35" stroke="#38bdf8" stroke-dasharray="4 6" fill="none">
+    <path d="M200,420 Q450,220 800,340" stroke-width="1.5"/>
+    <path d="M500,400 Q750,180 1100,280" stroke-width="1.5"/>
+    <circle cx="200" cy="420" r="3" fill="#38bdf8"/>
+    <circle cx="800" cy="340" r="3" fill="#38bdf8"/>
+    <circle cx="500" cy="400" r="3" fill="#38bdf8"/>
+    <circle cx="1100" cy="280" r="3" fill="#38bdf8"/>
+  </g>
+
+  <!-- Foreground Observation Deck / High-Tech Executive Terrace -->
+  <g id="foreground-terrace">
+    <!-- Terrace Floor Base -->
+    <path d="M0,660 L1200,600 L1200,800 L0,800 Z" fill="url(#terraceGrad)"/>
+    <path d="M0,660 L1200,600 L1200,605 L0,665 Z" fill="#334155"/>
+    <line x1="0" y1="660" x2="1200" y2="600" stroke="#38bdf8" stroke-width="2" opacity="0.8"/>
+
+    <!-- Sleek Architectural Deck Railing -->
+    <!-- Upright Posts -->
+    <rect x="80" y="580" width="8" height="90" fill="#475569"/>
+    <rect x="280" y="565" width="8" height="90" fill="#475569"/>
+    <rect x="480" y="550" width="8" height="90" fill="#475569"/>
+    <rect x="680" y="535" width="8" height="90" fill="#475569"/>
+    <rect x="880" y="520" width="8" height="90" fill="#475569"/>
+    <rect x="1080" y="505" width="8" height="90" fill="#475569"/>
+
+    <!-- Glass Panels -->
+    <polygon points="88,585 280,570 280,645 88,660" fill="url(#glassRailing)"/>
+    <polygon points="288,570 480,555 480,630 288,645" fill="url(#glassRailing)"/>
+    <polygon points="488,555 680,540 680,615 488,630" fill="url(#glassRailing)"/>
+    <polygon points="688,540 880,525 880,600 688,615" fill="url(#glassRailing)"/>
+    <polygon points="888,525 1080,510 1080,585 888,600" fill="url(#glassRailing)"/>
+
+    <!-- Handrail (Top bar with neon/ambient edge) -->
+    <polygon points="0,592 1200,502 1200,494 0,584" fill="#64748b"/>
+    <polygon points="0,584 1200,494 1200,491 0,581" fill="#94a3b8"/>
+    <line x1="0" y1="581" x2="1200" y2="491" stroke="#38bdf8" stroke-width="2" opacity="0.9" filter="url(#glow)"/>
+  </g>
+
+  <!-- FOREGROUND FIGURE: Professional Woman Looking at the Horizon (Back View / Silhouette with elegant rim light) -->
+  <g id="debora-figure" transform="translate(730, 290)">
+    <!-- Ambient Shadow on Floor -->
+    <ellipse cx="140" cy="460" rx="90" ry="18" fill="#050b14" opacity="0.8"/>
+
+    <!-- Professional Blazer / Body (Back-facing, posture of confidence and strategic vision) -->
+    <!-- Legs / Tailored Trousers -->
+    <path d="M105,430 L100,460 L125,460 L132,380 L115,380 Z" fill="#0f172a"/>
+    <path d="M142,380 L150,460 L175,460 L170,430 L160,380 Z" fill="#0b1322"/>
+
+    <!-- Torso / Executive Blazer (Navy / Charcoal with subtle shading) -->
+    <path d="M85,240 
+             C70,260 65,330 75,390 
+             C90,400 110,405 138,405 
+             C165,405 185,400 200,390 
+             C210,330 205,260 190,240 
+             C175,230 155,225 138,225 
+             C120,225 100,230 85,240 Z" 
+          fill="#111c2e"/>
+
+    <!-- Blazer Seams & Tailoring Lines -->
+    <path d="M138,230 L138,405" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M105,245 C115,280 118,340 112,395" stroke="#0a101d" stroke-width="2"/>
+    <path d="M170,245 C160,280 158,340 164,395" stroke="#0a101d" stroke-width="2"/>
+
+    <!-- Arms & Hands resting calmly / Tablet or portfolio in hand -->
+    <!-- Left Arm & Hand resting on rail -->
+    <path d="M85,245 C65,270 55,310 50,360 C55,365 72,365 78,350 C85,310 92,275 100,255 Z" fill="#0e1726"/>
+    <!-- Left Hand touching railing -->
+    <path d="M48,358 C45,365 52,372 60,370 C68,368 68,358 60,354 Z" fill="#c28e75"/>
+
+    <!-- Right Arm holding professional tablet/portfolio folder -->
+    <path d="M190,245 C205,270 215,310 220,355 C215,360 200,362 195,348 C188,310 182,275 175,255 Z" fill="#0b121f"/>
+    <!-- Right Hand -->
+    <path d="M216,350 C220,358 214,366 205,365 C198,364 198,354 205,350 Z" fill="#b07d66"/>
+    <!-- Executive Folder / Digital Tablet -->
+    <polygon points="202,330 232,322 238,365 208,373" fill="#0284c7" opacity="0.9"/>
+    <polygon points="204,333 230,326 235,362 209,369" fill="#38bdf8" opacity="0.75"/>
+
+    <!-- Shoulders & Collar -->
+    <path d="M102,230 C115,245 138,248 138,248 C138,248 160,245 173,230 C155,222 120,222 102,230 Z" fill="#1e293b"/>
+
+    <!-- Neck -->
+    <path d="M124,195 L151,195 L154,228 L121,228 Z" fill="#b8836c"/>
+
+    <!-- Head & Hair (Dark wavy/textured hair from back/3-quarters view, confident head tilt toward the ships and ocean) -->
+    <!-- Base Head shape -->
+    <ellipse cx="138" cy="180" rx="26" ry="32" fill="#1e293b"/>
+
+    <!-- Dark Wavy Volume Hair (Accurately styled with wavy curves & gentle movement) -->
+    <path d="M112,175 
+             C105,145 120,120 138,120 
+             C158,120 173,145 166,175 
+             C175,190 178,215 172,235 
+             C165,245 155,250 148,242 
+             C142,235 140,220 138,215 
+             C135,220 130,238 124,242 
+             C118,246 110,240 106,230 
+             C100,210 105,190 112,175 Z" 
+          fill="#111827"/>
+
+    <!-- Wavy Hair Strands & Highlights -->
+    <path d="M120,135 C132,130 148,130 156,138 C162,150 165,175 160,195" stroke="#1f2937" stroke-width="4" fill="none"/>
+    <path d="M126,145 C135,150 142,165 140,185 C138,205 132,220 128,230" stroke="#1f2937" stroke-width="3" fill="none"/>
+    <path d="M148,145 C155,155 158,175 154,195 C150,210 146,225 144,232" stroke="#1f2937" stroke-width="3" fill="none"/>
+
+    <!-- Golden & Sunset Rim Light on Right Shoulder, Hair & Blazer (Subtle edge glow from sunset) -->
+    <path d="M158,125 C170,140 174,170 170,200 C168,215 172,230 170,235" 
+          stroke="#f5af6e" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.85"/>
+    <path d="M174,232 C188,242 205,260 200,310 C198,340 195,380 190,390" 
+          stroke="#f5af6e" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7"/>
+    <path d="M216,350 C220,358 214,366 205,365" stroke="#ffd599" stroke-width="2" fill="none" opacity="0.8"/>
+
+    <!-- Subtle Cyan Rim Light on Left (Tech / Global Comex lighting) -->
+    <path d="M115,130 C108,145 106,170 110,195 C112,210 108,225 106,232" 
+          stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+    <path d="M102,232 C88,242 75,260 76,310 C78,340 78,375 80,390" 
+          stroke="#38bdf8" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.6"/>
+  </g>
+
+  <!-- High-Tech Global Trade Overlay UI Badges (Futuristic floating stats / indicators) -->
+  <g id="floating-ui-1" transform="translate(80, 200)">
+    <rect width="210" height="64" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.4"/>
+    <circle cx="32" cy="32" r="16" fill="#0284c7" fill-opacity="0.2"/>
+    <!-- Ship Icon -->
+    <path d="M24,35 L40,35 L38,39 L26,39 Z M26,33 L38,33 L36,27 L28,27 Z" fill="#38bdf8"/>
+    <text x="58" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1">OPERAÇÕES GLOBAIS</text>
+    <text x="58" y="47" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Exportação End-to-End</text>
+  </g>
+
+  <g id="floating-ui-2" transform="translate(940, 180)">
+    <rect width="200" height="64" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.4"/>
+    <circle cx="32" cy="32" r="16" fill="#10b981" fill-opacity="0.2"/>
+    <!-- Checkmark Shield Icon -->
+    <path d="M25,26 L32,23 L39,26 C39,33 32,39 32,39 C32,39 25,33 25,26 Z M29,31 L32,34 L36,28" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="58" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1">COMPLIANCE & ADUANA</text>
+    <text x="58" y="47" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">100% Conformidade</text>
+  </g>
+
+  <!-- Ambient Particles / Data Points -->
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="500" cy="300" r="2" filter="url(#glow)"/>
+    <circle cx="620" cy="220" r="2.5" filter="url(#glow)"/>
+    <circle cx="340" cy="350" r="1.5"/>
+    <circle cx="900" cy="260" r="2"/>
+    <circle cx="750" cy="180" r="2.5" filter="url(#glow)"/>
+  </g>
+</svg>
